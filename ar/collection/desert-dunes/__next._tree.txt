@@ -1,0 +1,12 @@
+:HL["/the-galleria-preview/_next/static/chunks/0sgg47dljf67h.css","style"]
+:HL["/the-galleria-preview/_next/static/chunks/03d_9q8bf81t1.css","style"]
+:HL["/the-galleria-preview/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/the-galleria-preview/_next/static/media/861d9be630ba44be-s.p.0da8nscnv1nkd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/the-galleria-preview/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/the-galleria-preview/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/the-galleria-preview/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"category","t":"d","k":"desert-dunes","s":["browse","travel-posters"]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"collection","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"ar","h":96,"c":"$Q2"}]]
+0:{"b":"dB8l-AX0kZ5QAuvnbJHfW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
